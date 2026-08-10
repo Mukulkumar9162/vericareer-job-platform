@@ -1,0 +1,86 @@
+.newsletter{
+width:min(1180px,calc(100% - 40px));
+margin:30px auto 0
+}
+.newsletter-inner{
+    position:relative;display:flex;
+    justify-content:space-between;
+
+    margin-bottom: 60px;
+    align-items:center;gap:30px;
+    padding:38px;border-radius:26px;
+    border:1px solid rgba(153,174,220,.1);
+    background:linear-gradient(110deg,
+    rgba(101, 114, 139, 0.9),rgba(92, 116, 157, 0.82));
+    overflow:hidden
+    
+}.newsletter-inner:after{
+    content:"";
+    position:absolute;
+    width:260px;
+    height:260px;
+    right:10%;top:-180px;
+    border-radius:50%;
+    background:#6350ff;
+    filter:blur(90px);opacity:.17
+}
+    .newsletter-inner h2{
+        font-size:clamp(26px,3vw,40px);
+        letter-spacing:-.04em;margin:12px 0 7px
+    }
+    .newsletter-inner p{
+        color:#131314;
+        font-size:12px;margin:0;
+        max-width:570px;line-height:1.7
+    }
+    .newsletter form{
+        display:flex;
+        gap:8px;
+        position:relative;z-index:2
+    }
+    .newsletter form>div{
+        display:flex;
+        align-items:center;gap:8px;
+        padding:0 13px;width:270px;
+        height:48px;border:1px solid rgba(52, 99, 201, 0.12);
+        background:rgba(14, 14, 14, 0.035);
+        border-radius:13px;color:#202123
+        
+    }
+    .newsletter input{
+        width:100%;border:0;outline:0;
+        background:transparent;color:#090909;
+        font-size:12px
+    }
+        .newsletter button{
+            height:48px;padding:0 18px;
+            border-radius:13px;
+            color:white;
+            
+            font-weight:850;
+            background:linear-gradient(135deg,#7659ff,#3e9bff)
+        }
+        .newsletter-success{
+            display:flex;
+            align-items:center;
+            gap:8px;color:#64e8b0;
+            
+            font-weight:800
+        }
+            .newsletter-success .icon{
+                padding:6px;
+                border-radius:10px;
+                background:rgba(79,227,164,.08)
+            }
+            @media(max-width:760px)
+            {
+                .newsletter{
+                    width:calc(100% - 28px)}
+        .newsletter-inner{
+            flex-direction:column;
+            align-items:stretch;
+            padding:28px}
+            .newsletter form{
+                flex-direction:column
+            }
+            .newsletter form>div{width:100%}}

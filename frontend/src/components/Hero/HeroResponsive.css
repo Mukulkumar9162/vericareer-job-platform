@@ -1,0 +1,212 @@
+/* ==========================================
+        HERO RESPONSIVE
+========================================== */
+
+/* ---------- Large Laptop ---------- */
+
+@media (max-width: 1400px) {
+  .hero-title {
+    font-size: 64px;
+  }
+
+  .hero-container {
+    gap: 60px;
+  }
+}
+
+/* ---------- Laptop ---------- */
+
+@media (max-width: 1200px) {
+  .hero-container {
+    grid-template-columns: 1fr;
+
+    text-align: center;
+
+    gap: 80px;
+  }
+
+  .hero-left {
+    align-items: center;
+  }
+
+  .hero-description {
+    max-width: 700px;
+  }
+
+  .hero-features {
+    justify-content: center;
+  }
+
+  .hero-buttons {
+    justify-content: center;
+  }
+
+  .hero-stats {
+    justify-content: center;
+  }
+
+  .hero-image-wrapper {
+    max-width: 550px;
+
+    margin: auto;
+  }
+
+  .card-1 {
+    left: 0;
+  }
+
+  .card-2 {
+    right: 0;
+  }
+
+  .glass-card {
+    right: 50%;
+
+    transform: translateX(50%);
+
+    bottom: -40px;
+
+    top: auto;
+  }
+}
+
+/* ---------- Tablet ---------- */
+
+@media (max-width: 992px) {
+  .hero {
+    padding: 120px 0 80px;
+  }
+
+  .hero-title {
+    font-size: 54px;
+
+    letter-spacing: -2px;
+  }
+
+  .hero-description {
+    font-size: 17px;
+  }
+
+  .hero-buttons {
+    flex-wrap: wrap;
+  }
+
+  .hero-stats {
+    gap: 18px;
+  }
+
+  .stat-card {
+    min-width: 170px;
+  }
+}
+
+/* ---------- Mobile ---------- */
+
+@media (max-width: 768px) {
+  .hero {
+    padding: 100px 0 70px;
+  }
+
+  .hero-title {
+    font-size: 42px;
+
+    line-height: 1.2;
+  }
+
+  .hero-description {
+    font-size: 16px;
+  }
+
+  .hero-features {
+    flex-direction: column;
+
+    align-items: center;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+
+    width: 100%;
+  }
+
+  .primary-btn,
+  .secondary-btn {
+    width: 100%;
+
+    justify-content: center;
+  }
+
+  .hero-stats {
+    flex-direction: column;
+
+    align-items: center;
+
+    width: 100%;
+  }
+
+  .stat-card {
+    width: 100%;
+
+    max-width: 330px;
+  }
+
+  .floating-card {
+    display: none;
+  }
+
+  .glass-card {
+    position: relative;
+
+    right: auto;
+
+    bottom: auto;
+
+    transform: none;
+
+    margin-top: 30px;
+
+    width: 100%;
+
+    max-width: 340px;
+
+    margin-inline: auto;
+  }
+}
+
+/* ---------- Small Mobile ---------- */
+
+@media (max-width: 480px) {
+  .hero-title {
+    font-size: 34px;
+  }
+
+  .hero-badge {
+    font-size: 12px;
+
+    padding: 10px 16px;
+  }
+
+  .hero-description {
+    font-size: 15px;
+  }
+
+  .feature-item {
+    width: 100%;
+
+    justify-content: center;
+  }
+
+  .hero-image-wrapper {
+    max-width: 320px;
+  }
+
+  .blur-1,
+  .blur-2,
+  .blur-3 {
+    display: none;
+  }
+
+  .hero-grid {
+    opacity: 0.15;
+  }
+}

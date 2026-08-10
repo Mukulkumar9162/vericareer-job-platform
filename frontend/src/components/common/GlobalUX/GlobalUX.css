@@ -1,0 +1,235 @@
+.scroll-progress {
+  position: fixed;
+  left: 0;
+  top: 0;
+  height: 3px;
+  z-index: 5000;
+  background: linear-gradient(90deg, #2563eb, #7c3aed, #06b6d4);
+  box-shadow: 0 0 18px rgba(37, 99, 235, 0.55);
+  pointer-events: none;
+}
+.back-top {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  z-index: 1200;
+  width: 46px;
+  height: 46px;
+  border: 1px solid rgba(255, 255, 255, 0.85);
+  border-radius: 15px;
+  background: rgba(255, 255, 255, 0.76);
+  backdrop-filter: blur(18px);
+  box-shadow: 0 18px 45px rgba(15, 23, 42, 0.16);
+  color: #2563eb;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+}
+.command-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 4000;
+  background: rgba(4, 10, 25, 0.48);
+  backdrop-filter: blur(10px);
+  display: grid;
+  place-items: start center;
+  padding: 12vh 20px 20px;
+}
+.command-box {
+  width: min(680px, 100%);
+  border: 1px solid rgba(255, 255, 255, 0.72);
+  border-radius: 24px;
+  background: rgba(255, 255, 255, 0.88);
+  box-shadow: 0 35px 100px rgba(0, 0, 0, 0.25);
+  overflow: hidden;
+}
+.command-input {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 18px 20px;
+  border-bottom: 1px solid rgba(15, 23, 42, 0.08);
+}
+.command-input svg {
+  color: #64748b;
+}
+.command-input input {
+  flex: 1;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  font-size: 17px;
+  color: #0f172a;
+}
+.command-input kbd {
+  font-size: 10px;
+  padding: 5px 7px;
+  border: 1px solid #dbe3ee;
+  border-radius: 7px;
+  color: #64748b;
+}
+.command-input button {
+  border: 0;
+  background: #eef2f7;
+  color: #64748b;
+  width: 30px;
+  height: 30px;
+  border-radius: 9px;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+}
+.command-hints {
+  padding: 10px;
+}
+.command-hints button {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  padding: 14px 15px;
+  border: 0;
+  background: transparent;
+  border-radius: 13px;
+  cursor: pointer;
+  color: #0f172a;
+  font-weight: 800;
+  text-align: left;
+}
+.command-hints button:hover {
+  background: #eef5ff;
+  color: #2563eb;
+}
+.command-hints small {
+  color: #94a3b8;
+  font-weight: 600;
+}
+.command-foot {
+  padding: 13px 18px;
+  color: #94a3b8;
+  font-size: 12px;
+  background: #f8fafc;
+}
+.command-foot b {
+  color: #64748b;
+}
+@media (max-width: 600px) {
+  .back-top {
+    right: 15px;
+    bottom: 15px;
+  }
+  .command-overlay {
+    padding: 8vh 12px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .scroll-progress {
+    transition: none;
+  }
+  .back-top {
+    scroll-behavior: auto;
+  }
+}
+
+:root {
+  --spot-x: -500px;
+  --spot-y: -500px;
+}
+.cursor-spotlight {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background: radial-gradient(
+    420px circle at var(--spot-x) var(--spot-y),
+    rgba(96, 165, 250, 0.075),
+    transparent 62%
+  );
+  mix-blend-mode: multiply;
+  opacity: 0.85;
+  transition: opacity 0.25s ease;
+}
+.offline-pill {
+  position: fixed;
+  top: 14px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 5100;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 10px 15px;
+  border-radius: 999px;
+  background: rgba(15, 23, 42, 0.92);
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: 0 16px 45px rgba(0, 0, 0, 0.22);
+  font-size: 12px;
+  font-weight: 800;
+  backdrop-filter: blur(16px);
+}
+.offline-pill svg {
+  color: #fbbf24;
+}
+.command-hints button span {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.command-hints button span small {
+  font-size: 11px;
+  color: #94a3b8;
+  font-weight: 600;
+}
+.command-no-results {
+  display: grid;
+  place-items: center;
+  gap: 7px;
+  padding: 36px;
+  color: #94a3b8;
+}
+.command-no-results svg {
+  font-size: 24px;
+  color: #60a5fa;
+}
+.command-no-results b {
+  color: #334155;
+}
+.command-foot {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+.command-foot b {
+  padding: 3px 6px;
+  border: 1px solid #dbe3ee;
+  border-radius: 6px;
+  background: #fff;
+}
+.command-foot span:nth-of-type(2) {
+  margin-left: auto;
+}
+@media (max-width: 700px) {
+  .cursor-spotlight {
+    display: none;
+  }
+  .offline-pill {
+    width: calc(100% - 24px);
+    justify-content: center;
+    text-align: center;
+  }
+  .command-foot span {
+    display: none;
+  }
+  .command-foot {
+    justify-content: flex-end;
+  }
+  .command-foot span:nth-of-type(2) {
+    display: inline;
+    margin-left: auto;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .cursor-spotlight {
+    display: none;
+  }
+}

@@ -1,0 +1,91 @@
+.contact-head {
+  max-width: 800px;
+  padding: 55px 0 40px;
+}
+.contact-head h1 {
+  font-size: clamp(46px, 6vw, 72px);
+  line-height: 1;
+  letter-spacing: -3px;
+  margin: 15px 0;
+}
+.contact-head h1 span {
+  color: #2563eb;
+}
+.contact-head p {
+  color: #64748b;
+  font-size: 18px;
+  line-height: 1.8;
+}
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 24px;
+}
+.contact-card {
+  padding: 32px;
+  border-radius: 28px;
+}
+.contact-card label {
+  display: block;
+  font-size: 13px;
+  font-weight: 800;
+  color: #475569;
+  margin-bottom: 16px;
+}
+.contact-card input,
+.contact-card textarea {
+  display: block;
+  width: 100%;
+  margin-top: 7px;
+  padding: 14px;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  outline: 0;
+  resize: vertical;
+}
+.contact-card input:focus,
+.contact-card textarea:focus {
+  border-color: #93c5fd;
+  box-shadow: 0 0 0 4px #eff6ff;
+}
+.contact-card button {
+  border: 0;
+  border-radius: 14px;
+  padding: 14px 18px;
+  background: linear-gradient(135deg, #2563eb, #7c3aed);
+  color: #fff;
+  font-weight: 900;
+}
+.contact-side {
+  display: grid;
+  gap: 15px;
+  align-content: start;
+}
+.contact-side > div {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 22px;
+  border-radius: 22px;
+  background: #fff;
+  border: 1px solid rgba(15, 23, 42, 0.07);
+  box-shadow: 0 14px 40px rgba(15, 23, 42, 0.05);
+  color: #64748b;
+}
+.contact-side svg {
+  color: #2563eb;
+  margin-top: 3px;
+}
+.contact-side b {
+  display: block;
+  color: #0f172a;
+  margin-bottom: 5px;
+}
+.contact-side span {
+  line-height: 1.6;
+}
+@media (max-width: 800px) {
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+}

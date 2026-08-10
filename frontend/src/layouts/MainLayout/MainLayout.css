@@ -1,0 +1,8 @@
+.route-stage {
+  min-height: 100%;
+}
+@media (prefers-reduced-motion: reduce) {
+  .route-stage {
+    transition: none;
+  }
+}

@@ -1,0 +1,79 @@
+[
+  {
+    "id": "co-1",
+    "name": "NovaTech",
+    "logo": "N",
+    "industry": "Technology",
+    "location": "Bengaluru, India",
+    "employees": "500–1,000",
+    "rating": 4.8,
+    "openJobs": 2,
+    "about": "Product engineering company building modern digital platforms."
+  },
+  {
+    "id": "co-2",
+    "name": "PixelForge",
+    "logo": "P",
+    "industry": "Design & SaaS",
+    "location": "Remote, India",
+    "employees": "200–500",
+    "rating": 4.7,
+    "openJobs": 1,
+    "about": "Design-led SaaS team focused on elegant customer experiences."
+  },
+  {
+    "id": "co-3",
+    "name": "CloudSprint",
+    "logo": "C",
+    "industry": "Cloud Technology",
+    "location": "Hyderabad, India",
+    "employees": "500–1,000",
+    "rating": 4.6,
+    "openJobs": 1,
+    "about": "Cloud infrastructure and developer platform company."
+  },
+  {
+    "id": "co-4",
+    "name": "InsightWorks",
+    "logo": "I",
+    "industry": "Analytics",
+    "location": "Pune, India",
+    "employees": "100–250",
+    "rating": 4.5,
+    "openJobs": 1,
+    "about": "Analytics company helping teams make data-backed decisions."
+  },
+  {
+    "id": "co-5",
+    "name": "MarketMint",
+    "logo": "M",
+    "industry": "Marketing",
+    "location": "Mumbai, India",
+    "employees": "100–250",
+    "rating": 4.4,
+    "openJobs": 1,
+    "about": "Growth marketing studio for ambitious consumer brands."
+  },
+  {
+    "id": "co-6",
+    "name": "PeopleFirst",
+    "logo": "P",
+    "industry": "Human Resources",
+    "location": "Gurugram, India",
+    "employees": "250–500",
+    "rating": 4.6,
+    "openJobs": 1,
+    "about": "People operations and talent solutions company."
+  },
+  {
+    "id": "co-7",
+    "name": "BrightStack",
+    "logo": "B",
+    "industry": "Technology",
+    "location": "Jaipur, India",
+    "employees": "50–100",
+    "rating": 4.5,
+    "openJobs": 1,
+    "about": "A product studio building web applications for startups."
+  }
+]

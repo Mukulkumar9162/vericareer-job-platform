@@ -1,0 +1,31 @@
+.notfound {
+  min-height: 70vh;
+  display: grid;
+  place-items: center;
+  text-align: center;
+}
+.notfound h1 {
+  font-size: 120px;
+  line-height: 1;
+  margin: 0;
+  background: linear-gradient(135deg, #2563eb, #7c3aed);
+  
+  color: transparent;
+}
+.notfound h2 {
+  font-size: 32px;
+  margin: 10px;
+}
+.notfound p {
+  color: #64748b;
+}
+.notfound a {
+  display: inline-flex;
+  margin-top: 15px;
+  padding: 13px 18px;
+  border-radius: 14px;
+  background: #2563eb;
+  color: #fff;
+  font-weight: 900;
+  text-decoration: none;
+}

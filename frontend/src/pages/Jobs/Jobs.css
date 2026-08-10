@@ -1,0 +1,150 @@
+.jobs-page-shell {
+  padding-top: 55px;
+}
+.jobs-page-head {
+  max-width: 820px;
+  margin-bottom: 25px;
+}
+.jobs-page-head h1 {
+  font-size: clamp(42px, 6vw, 72px);
+  letter-spacing: -3px;
+  line-height: 1.02;
+  margin: 15px 0;
+  color: #0f172a;
+}
+.jobs-page-head h1 span,
+.company-detail h1 span {
+  background: linear-gradient(135deg, #2563eb, #7c3aed);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.jobs-page-head p {
+  font-size: 18px;
+  color: #64748b;
+  line-height: 1.8;
+  max-width: 720px;
+}
+.filter-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  padding: 12px;
+  border-radius: 20px;
+}
+.filter-row select,
+.filter-reset {
+  height: 44px;
+  padding: 0 13px;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+  background: #fff;
+  color: #475569;
+  font-weight: 700;
+  font-size: 13px;
+}
+.filter-title {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #2563eb;
+  font-weight: 900;
+  padding: 0 8px;
+}
+.filter-reset {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #64748b;
+}
+.results-line {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 18px 3px 22px;
+  color: #64748b;
+  font-size: 13px;
+}
+.results-line span:last-child {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #16a34a;
+  font-weight: 800;
+}
+.jobs-page-shell .jobs-grid {
+  margin-top: 10px;
+}
+@media (max-width: 700px) {
+  .filter-row {
+    align-items: stretch;
+  }
+  .filter-row select,
+  .filter-reset {
+    width: 100%;
+  }
+  .filter-reset {
+    justify-content: center;
+    margin-left: 0;
+  }
+  .results-line {
+    gap: 12px;
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin-top: 34px;
+}
+.pagination > div {
+  display: flex;
+  gap: 6px;
+}
+.pagination button {
+  min-width: 42px;
+  height: 42px;
+  border: 1px solid rgba(37, 99, 235, 0.1);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.72);
+  color: #475569;
+  font-weight: 800;
+  cursor: pointer;
+  transition: 0.25s;
+}
+.pagination button:hover:not(:disabled) {
+  transform: translateY(-2px);
+  border-color: #93c5fd;
+  color: #2563eb;
+}
+.pagination button.active {
+  background: linear-gradient(135deg, #2563eb, #7c3aed);
+  color: #fff;
+  border-color: transparent;
+  box-shadow: 0 10px 25px rgba(37, 99, 235, 0.2);
+}
+.pagination button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+.empty strong {
+  display: block;
+  color: #0f172a;
+  font-size: 18px;
+}
+.empty p {
+  margin: 8px 0 18px;
+}
+.empty .filter-reset {
+  border: 0;
+  padding: 11px 15px;
+  border-radius: 12px;
+  background: #eff6ff;
+  color: #2563eb;
+  font-weight: 800;
+}
